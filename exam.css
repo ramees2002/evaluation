@@ -1,0 +1,205 @@
+.main{
+    height: 1500px;
+    width: 100%;
+    background-color: rgb(199, 9, 9);
+    
+}
+body{
+    margin: 0px;
+}
+.sub1{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+.box1{
+    height: 100%;
+    width: 30%;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box2{
+    height: 100%;
+    width: 40%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.box3{
+    height: 100%;
+    width: 30%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.a{
+    font-weight:lighter;
+    font-size: 24px;
+    
+}
+.sub2{
+    background-color:white;
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+.s2left{
+    height: 100%;
+    width: 60%;
+    background-color: white;
+    
+    
+
+}
+.s2right{
+height: 100%;
+width: 40%;
+background-color: white;
+
+}
+.s2top{
+    height: 70%;
+    width: 100%;
+    background-color: white;
+
+}
+.s2bottom{
+height: 20%;
+width: 100%;
+background-color: white;
+}
+.c{
+    font-weight: bolder;
+
+    text-align: left
+}
+.button{
+    height: 100%;
+    width: 60%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+button{
+    width: 100px;
+    height: 40px;
+    background-color:brown;
+    border-radius: 25px;
+    border: none;
+
+
+}
+.button1{
+    background-color: white;
+    height: 100%;
+    width: 20%;
+}
+.d{
+    background-color: white;
+    border:solid 1px brown;
+    color: brown;
+}
+.secondheader{
+    background: linear-gradient(to right, #33ccff 0%, #ff99cc 100%);
+    width: 90%;
+    height: 100px;
+    margin: 50px;
+    border-radius: 10px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.sbox1{
+    background-color: lightblue;
+    height: 70%;
+    width: 27%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    
+}
+.sbox2{
+    background-color: white;
+    height: 70%;
+    width: 27%;
+    border-radius: 10px;
+}
+.sbox3{
+    background-color: white;
+    height: 70%;
+    width: 27%;
+    border-radius: 10px;
+}
+.simg1{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    
+}
+.sigmright{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.pg3{
+    height: 350px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+.pleft{
+background:white;
+
+height: 100%;
+width: 35%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.pright{
+    background-color: white;
+    height: 100%;
+    width: 65%;
+}
+.head1{
+    background-color: blue;
+    width: 100%;
+    height: 50px;
+}
+.h3main{
+    height: 350px;
+    width: 100%;
+    background-color: #ff99cc;
+    display: flex;
+}
+.h3left{
+    background-color: cadetblue;
+    height:100%;
+    width: 60%;
+}
+.h3right{
+    background-color: rgb(25, 199, 118);
+    height: 100%;
+    width: 40%;
+}
+.buttons3{
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
